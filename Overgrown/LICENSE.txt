@@ -1,0 +1,15 @@
+MEKAI GAMES Asset License
+Overgrown City – Post-Apocalyptic Skyscraper Kit
+
+Copyright MEKAI GAMES. All rights reserved.
+
+You may use, adapt and embed these assets in your own commercial and
+noncommercial games. You may distribute them as part of a finished game
+and show them in that game's promotional material.
+
+You may not sell, sublicense or redistribute these assets as standalone
+files, an asset collection, a template library or a source package.
+The same restriction applies to modified versions.
+
+You may not use these assets for NFTs or to train, fine-tune or build
+datasets for artificial intelligence models.

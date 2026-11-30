@@ -1,0 +1,26 @@
+[gd_resource type="Resource" format=3]
+
+[resource]
+metadata/metri_al_secondo = {
+  "Construction_Female_01": 1.331,
+  "Construction_Male_02": 1.402,
+  "Construction_Male_03": 1.402,
+  "Construction_Male_05": 1.402,
+  "Construction_Male_07": 1.402,
+  "Construction_Male_08": 1.402,
+  "Female_Adult_01": 1.331,
+  "Female_Adult_04": 1.331,
+  "Female_Adult_06": 1.331,
+  "Female_Adult_09": 1.331,
+  "Female_Adult_13": 1.331,
+  "Female_Adult_14": 1.331,
+  "Female_Child_01": 1.116,
+  "Male_Adult_03": 1.402,
+  "Male_Adult_04": 1.402,
+  "Male_Adult_07": 1.402,
+  "Male_Adult_12": 1.402,
+  "Male_Adult_17": 1.402,
+  "Military_Male_01": 1.402,
+  "Military_Male_03": 1.402,
+  "Military_Male_04": 1.402
+}
