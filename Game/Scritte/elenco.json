@@ -1,0 +1,1418 @@
+[
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_277c14896c3a",
+		"colore": "c9b98f",
+		"largo": 0.370000004768372,
+		"stile": "stampa",
+		"testo": "31A"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_dc48aa3d6202",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "31D"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_21f487c8ac88",
+		"colore": "c9b98f",
+		"largo": 0.349999994039536,
+		"stile": "stampa",
+		"testo": "31E"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_b30c3c225023",
+		"colore": "c9b98f",
+		"largo": 0.340000003576279,
+		"stile": "stampa",
+		"testo": "31F"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_f132cf66d179",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "31H"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_e65c270cc977",
+		"colore": "c9b98f",
+		"largo": 0.370000004768372,
+		"stile": "stampa",
+		"testo": "31B"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_8b32f65fa183",
+		"colore": "c9b98f",
+		"largo": 0.365000009536743,
+		"stile": "stampa",
+		"testo": "31C"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_e003e0f0fa91",
+		"colore": "c9b98f",
+		"largo": 0.370000004768372,
+		"stile": "stampa",
+		"testo": "30A"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_a1968d031234",
+		"colore": "c9b98f",
+		"largo": 0.365000009536743,
+		"stile": "stampa",
+		"testo": "30C"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_180a08462a60",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "30D"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_5ada802cc5d7",
+		"colore": "c9b98f",
+		"largo": 0.349999994039536,
+		"stile": "stampa",
+		"testo": "30E"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_d72e231d4d59",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "30H"
+	},
+	{
+		"alto": 0.144999995827675,
+		"chiave": "stampa_7ac4609191dc",
+		"colore": "06240f",
+		"largo": 0.215000003576279,
+		"stile": "stampa",
+		"testo": "EXIT"
+	},
+	{
+		"alto": 0.215000003576279,
+		"chiave": "stampa_b7fb56c6213c",
+		"colore": "5a1712",
+		"largo": 0.379999995231628,
+		"stile": "stampa",
+		"testo": "FIRE DOOR\nKEEP CLOSED"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_7929a24800b9",
+		"colore": "c9b98f",
+		"largo": 0.370000004768372,
+		"stile": "stampa",
+		"testo": "29A"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_74b7e08a1055",
+		"colore": "c9b98f",
+		"largo": 0.365000009536743,
+		"stile": "stampa",
+		"testo": "29C"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_6bd661f330aa",
+		"colore": "c9b98f",
+		"largo": 0.349999994039536,
+		"stile": "stampa",
+		"testo": "29E"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_ec34e5b3d145",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "29D"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_730929cc508b",
+		"colore": "c9b98f",
+		"largo": 0.384999990463257,
+		"stile": "stampa",
+		"testo": "29H"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_bca703676a5b",
+		"colore": "c9b98f",
+		"largo": 0.340000003576279,
+		"stile": "stampa",
+		"testo": "29F"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_41fc115a4a2b",
+		"colore": "c9b98f",
+		"largo": 0.370000004768372,
+		"stile": "stampa",
+		"testo": "29B"
+	},
+	{
+		"alto": 0.330000013113022,
+		"chiave": "stampa_6e9a3f243b90",
+		"colore": "d8c27a",
+		"largo": 1.02999997138977,
+		"stile": "stampa",
+		"testo": "MAIN BREAKER\nLIFT BACKUP LINE"
+	},
+	{
+		"alto": 0.109999999403954,
+		"chiave": "stampa_20622587b979",
+		"colore": "1d1d1b",
+		"largo": 0.284999996423721,
+		"stile": "stampa",
+		"testo": "MARCH"
+	},
+	{
+		"alto": 0.294999986886978,
+		"chiave": "stampa_a9c610ea8a5c",
+		"colore": "b0261c",
+		"largo": 0.245000004768372,
+		"stile": "stampa",
+		"testo": "17"
+	},
+	{
+		"alto": 0.219999998807907,
+		"chiave": "stampa_eb41b66b29a7",
+		"colore": "e9e4d6",
+		"largo": 1.28999996185303,
+		"stile": "stampa",
+		"testo": "SERVICE LIFT  ·  G"
+	},
+	{
+		"alto": 0.574999988079071,
+		"chiave": "stampa_fad41f1ce304",
+		"colore": "eef1f4",
+		"largo": 2.16000008583069,
+		"stile": "stampa",
+		"testo": "S-CORP  ·  CONVOY LOADING\nNT-966  →  NORTH TRANSFER"
+	},
+	{
+		"alto": 0.409999996423721,
+		"chiave": "stampa_2c70e2b6b4ba",
+		"colore": "1d1d1b",
+		"largo": 2.16000008583069,
+		"stile": "stampa",
+		"testo": "TRANSFER DAY  ·  05:00 – 07:00\nALL CASES S-1 … S-6"
+	},
+	{
+		"alto": 0.264999985694885,
+		"chiave": "stencil_cc1a012c24e6",
+		"colore": "e8e2cf",
+		"largo": 1.22000002861023,
+		"stile": "stencil",
+		"testo": "S-CORP  ·  CONVOY NT-966\nNORTH TRANSFER"
+	},
+	{
+		"alto": 0.224999994039536,
+		"chiave": "stencil_285e6870674a",
+		"colore": "1d1d1b",
+		"largo": 0.400000005960464,
+		"stile": "stencil",
+		"testo": "S-CORP\nCONTAINMENT\nS-1"
+	},
+	{
+		"alto": 0.224999994039536,
+		"chiave": "stencil_987229cc269d",
+		"colore": "1d1d1b",
+		"largo": 0.400000005960464,
+		"stile": "stencil",
+		"testo": "S-CORP\nCONTAINMENT\nS-2"
+	},
+	{
+		"alto": 0.224999994039536,
+		"chiave": "stencil_42fa484400fc",
+		"colore": "1d1d1b",
+		"largo": 0.400000005960464,
+		"stile": "stencil",
+		"testo": "S-CORP\nCONTAINMENT\nS-3"
+	},
+	{
+		"alto": 0.224999994039536,
+		"chiave": "stencil_962d30a48c54",
+		"colore": "1d1d1b",
+		"largo": 0.400000005960464,
+		"stile": "stencil",
+		"testo": "S-CORP\nCONTAINMENT\nS-4"
+	},
+	{
+		"alto": 0.140000000596046,
+		"chiave": "stampa_d1b08bba0db6",
+		"colore": "eee5c9",
+		"largo": 1.66499996185303,
+		"stile": "stampa",
+		"testo": "STAFF PASSAGE / PALLET STORAGE"
+	},
+	{
+		"alto": 0.159999996423721,
+		"chiave": "stampa_d9786a81a1d1",
+		"colore": "eee5c9",
+		"largo": 1.66499996185303,
+		"stile": "stampa",
+		"testo": "STAFF PASSAGE / RECEIVING R"
+	},
+	{
+		"alto": 0.104999996721745,
+		"chiave": "stampa_4da0a9a3f2d0",
+		"colore": "eee5c9",
+		"largo": 1.0900000333786,
+		"stile": "stampa",
+		"testo": "BAY SUPERVISOR  /  LOOKOUT"
+	},
+	{
+		"alto": 0.109999999403954,
+		"chiave": "stampa_1a43639800c1",
+		"colore": "eee5c9",
+		"largo": 0.430000007152557,
+		"stile": "stampa",
+		"testo": "AUX  /  24 V"
+	},
+	{
+		"alto": 0.0850000008940697,
+		"chiave": "stampa_53adcfeb0712",
+		"colore": "eee5c9",
+		"largo": 0.119999997317791,
+		"stile": "stampa",
+		"testo": "E-01"
+	},
+	{
+		"alto": 0.0850000008940697,
+		"chiave": "stampa_a33633d151b0",
+		"colore": "eee5c9",
+		"largo": 0.119999997317791,
+		"stile": "stampa",
+		"testo": "E-02"
+	},
+	{
+		"alto": 0.0850000008940697,
+		"chiave": "stampa_5e2c55b94052",
+		"colore": "eee5c9",
+		"largo": 0.119999997317791,
+		"stile": "stampa",
+		"testo": "E-03"
+	},
+	{
+		"alto": 0.0850000008940697,
+		"chiave": "stampa_74609c9d958a",
+		"colore": "eee5c9",
+		"largo": 0.119999997317791,
+		"stile": "stampa",
+		"testo": "E-04"
+	},
+	{
+		"alto": 0.135000005364418,
+		"chiave": "stampa_30d13ebb8d74",
+		"colore": "eee5c9",
+		"largo": 0.904999971389771,
+		"stile": "stampa",
+		"testo": "R / RETURNS HOLD"
+	},
+	{
+		"alto": 0.174999997019768,
+		"chiave": "stampa_bc827d01cfaa",
+		"colore": "eee5c9",
+		"largo": 1.20000004768372,
+		"stile": "stampa",
+		"testo": "R / RECEIVING DESK"
+	},
+	{
+		"alto": 0.194999992847443,
+		"chiave": "stampa_624701417a8b",
+		"colore": "eee5c9",
+		"largo": 1.13499999046326,
+		"stile": "stampa",
+		"testo": "SERVICE RETURN"
+	},
+	{
+		"alto": 0.100000001490116,
+		"chiave": "stampa_33beff9eed89",
+		"colore": "eee5c9",
+		"largo": 1.59500002861023,
+		"stile": "stampa",
+		"testo": "PALLET STORAGE E  /  NO ACCESS FROM BAYS"
+	},
+	{
+		"alto": 0.264999985694885,
+		"chiave": "stampa_2a8a9c94cd46",
+		"colore": "eee5c9",
+		"largo": 1.61000001430511,
+		"stile": "stampa",
+		"testo": "STAFF ENTRANCE"
+	},
+	{
+		"alto": 0.0949999988079071,
+		"chiave": "stampa_6675d4bac75f",
+		"colore": "eee5c9",
+		"largo": 0.425000011920929,
+		"stile": "stampa",
+		"testo": "LEVELLER  04"
+	},
+	{
+		"alto": 0.0649999976158142,
+		"chiave": "stampa_4392eee95182",
+		"colore": "3b3025",
+		"largo": 0.0549999997019768,
+		"stile": "stampa",
+		"testo": "04"
+	},
+	{
+		"alto": 0.0500000007450581,
+		"chiave": "stampa_af61a7425903",
+		"colore": "eee5c9",
+		"largo": 0.435000002384186,
+		"stile": "stampa",
+		"testo": "ATTEMPT 04  /  PLAYBACK"
+	},
+	{
+		"alto": 0.119999997317791,
+		"chiave": "stampa_3a7e7b4fa9b2",
+		"colore": "eee5c9",
+		"largo": 0.555000007152557,
+		"stile": "stampa",
+		"testo": "SPARE FUSES"
+	},
+	{
+		"alto": 0.259999990463257,
+		"chiave": "stampa_39f7e32ba4d3",
+		"colore": "f4cf97",
+		"largo": 0.109999999403954,
+		"stile": "stampa",
+		"testo": "1"
+	},
+	{
+		"alto": 0.259999990463257,
+		"chiave": "stampa_ce8b43d2e74c",
+		"colore": "f4cf97",
+		"largo": 0.109999999403954,
+		"stile": "stampa",
+		"testo": "2"
+	},
+	{
+		"alto": 0.259999990463257,
+		"chiave": "stampa_c3fe3e2d2ede",
+		"colore": "f4cf97",
+		"largo": 0.109999999403954,
+		"stile": "stampa",
+		"testo": "3"
+	},
+	{
+		"alto": 0.0450000017881393,
+		"chiave": "stampa_1a0e3d1dd888",
+		"colore": "eee5c9",
+		"largo": 0.200000002980232,
+		"stile": "stampa",
+		"testo": "BROADCAST"
+	},
+	{
+		"alto": 0.0450000017881393,
+		"chiave": "stampa_fd0577f55767",
+		"colore": "eee5c9",
+		"largo": 0.135000005364418,
+		"stile": "stampa",
+		"testo": "ISOLATE"
+	},
+	{
+		"alto": 0.0750000029802322,
+		"chiave": "stampa_7d46ab3e51b5",
+		"colore": "eee5c9",
+		"largo": 0.435000002384186,
+		"stile": "stampa",
+		"testo": "SERVICE RETURN"
+	},
+	{
+		"alto": 0.185000002384186,
+		"chiave": "stampa_b01c2316b994",
+		"colore": "eee5c9",
+		"largo": 0.675000011920929,
+		"stile": "stampa",
+		"testo": "SHIFT CHANGE 06:00\nSTAFF ONLY"
+	},
+	{
+		"alto": 0.174999997019768,
+		"chiave": "stampa_656009a031c8",
+		"colore": "eee5c9",
+		"largo": 1.59500002861023,
+		"stile": "stampa",
+		"testo": "OUTBOUND  /  LANES 1 – 5"
+	},
+	{
+		"alto": 0.140000000596046,
+		"chiave": "stampa_2ef7d2031aab",
+		"colore": "eee5c9",
+		"largo": 1.00999999046326,
+		"stile": "stampa",
+		"testo": "FORKLIFT CHARGING"
+	},
+	{
+		"alto": 0.159999996423721,
+		"chiave": "stampa_2403eb02688e",
+		"colore": "eee5c9",
+		"largo": 0.720000028610229,
+		"stile": "stampa",
+		"testo": "STAFF ROOM"
+	},
+	{
+		"alto": 0.129999995231628,
+		"chiave": "stampa_7b63b125b9e3",
+		"colore": "eee5c9",
+		"largo": 1.42999994754791,
+		"stile": "stampa",
+		"testo": "SORTING  /  INBOUND PARCELS"
+	},
+	{
+		"alto": 0.144999995827675,
+		"chiave": "stampa_ebe69cb31a3d",
+		"colore": "eee5c9",
+		"largo": 1.59500002861023,
+		"stile": "stampa",
+		"testo": "BAYS 02 – 04  /  LOAD IN ORDER"
+	},
+	{
+		"alto": 0.129999995231628,
+		"chiave": "stampa_e5ccd340913d",
+		"colore": "eee5c9",
+		"largo": 1.50999999046326,
+		"stile": "stampa",
+		"testo": "OUTBOUND  /  CONVOY STAGING"
+	},
+	{
+		"alto": 0.150000005960464,
+		"chiave": "stampa_abe939ad5531",
+		"colore": "eee5c9",
+		"largo": 1.34500002861023,
+		"stile": "stampa",
+		"testo": "BAY D  /  CONVOY NT-066"
+	},
+	{
+		"alto": 0.170000001788139,
+		"chiave": "stampa_40e0e7fd6f25",
+		"colore": "eee5c9",
+		"largo": 2.18499994277954,
+		"stile": "stampa",
+		"testo": "BONDED STORE C  /  SECURE GOODS"
+	},
+	{
+		"alto": 0.129999995231628,
+		"chiave": "stampa_72e13c307713",
+		"colore": "eee5c9",
+		"largo": 1.25999999046326,
+		"stile": "stampa",
+		"testo": "C-DOCK  /  CONVEYOR FEED"
+	},
+	{
+		"alto": 0.200000002980232,
+		"chiave": "stampa_9e5f7b8a334a",
+		"colore": "d9a35c",
+		"largo": 0.540000021457672,
+		"stile": "stampa",
+		"testo": "C-DOCK"
+	},
+	{
+		"alto": 0.119999997317791,
+		"chiave": "stampa_86e46afb266a",
+		"colore": "eee5c9",
+		"largo": 1.59500002861023,
+		"stile": "stampa",
+		"testo": "BONDED  /  CUSTOMS SEAL REQUIRED"
+	},
+	{
+		"alto": 0.125,
+		"chiave": "stampa_cfa9d0dccbc6",
+		"colore": "eee5c9",
+		"largo": 1.17499995231628,
+		"stile": "stampa",
+		"testo": "STORE KEEPER  /  WAYBILLS"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_1a9b69bbfe2a",
+		"colore": "eee5c9",
+		"largo": 0.754999995231628,
+		"stile": "stampa",
+		"testo": "GUARD  /  ISSUE LOCKER"
+	},
+	{
+		"alto": 0.140000000596046,
+		"chiave": "stampa_b421b891f939",
+		"colore": "eee5c9",
+		"largo": 0.519999980926514,
+		"stile": "stampa",
+		"testo": "EMERGENCY RELEASE\nINSIDE ONLY"
+	},
+	{
+		"alto": 0.230000004172325,
+		"chiave": "stampa_8b2ed2b12e0d",
+		"colore": "d8cdb0",
+		"largo": 0.194999992847443,
+		"stile": "stampa",
+		"testo": "04"
+	},
+	{
+		"alto": 0.144999995827675,
+		"chiave": "stampa_9bff6cc8c3fe",
+		"colore": "eee5c9",
+		"largo": 0.685000002384186,
+		"stile": "stampa",
+		"testo": "M4  /  STORES"
+	},
+	{
+		"alto": 0.155000001192093,
+		"chiave": "stampa_b06c3d4d487d",
+		"colore": "eee5c9",
+		"largo": 1.0900000333786,
+		"stile": "stampa",
+		"testo": "RECORDS STORE  D2"
+	},
+	{
+		"alto": 0.115000002086163,
+		"chiave": "stampa_489138b1478f",
+		"colore": "eee5c9",
+		"largo": 1.25999999046326,
+		"stile": "stampa",
+		"testo": "D2  /  CONSIGNMENT RECORDS"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_457938de6d30",
+		"colore": "eee5c9",
+		"largo": 0.670000016689301,
+		"stile": "stampa",
+		"testo": "FLOOR LOAD  2 t / m²"
+	},
+	{
+		"alto": 0.0949999988079071,
+		"chiave": "stampa_f4af96ab89a4",
+		"colore": "eee5c9",
+		"largo": 1.34500002861023,
+		"stile": "stampa",
+		"testo": "FIRE CURTAIN  /  TRANSFER LOCKDOWN"
+	},
+	{
+		"alto": 0.0850000008940697,
+		"chiave": "stampa_7c482b02969e",
+		"colore": "eee5c9",
+		"largo": 1.0900000333786,
+		"stile": "stampa",
+		"testo": "KEY CONTROL  /  SHIFT SUPERVISOR"
+	},
+	{
+		"alto": 0.294999986886978,
+		"chiave": "stampa_6065e50964b2",
+		"colore": "d8cdb0",
+		"largo": 0.615000009536743,
+		"stile": "stampa",
+		"testo": "I I I I  I"
+	},
+	{
+		"alto": 0.485000014305115,
+		"chiave": "stampa_a4e71eb04e45",
+		"colore": "a9a493",
+		"largo": 1.63499999046326,
+		"stile": "stampa",
+		"testo": "NORTH TRANSFER\nYARD 2 — VEHICLE GATE"
+	},
+	{
+		"alto": 0.485000014305115,
+		"chiave": "stampa_f4499d29ba5f",
+		"colore": "f2ede0",
+		"largo": 1.28999996185303,
+		"stile": "stampa",
+		"testo": "ROAD CLOSED\nMILITARY ZONE"
+	},
+	{
+		"alto": 0.699999988079071,
+		"chiave": "stampa_4a3046f2cc1f",
+		"colore": "1d2a3a",
+		"largo": 1.28999996185303,
+		"stile": "stampa",
+		"testo": "EVACUATION QUEUE\nNORTH TRANSFER BUSES\nONE BAG PER PERSON"
+	},
+	{
+		"alto": 0.469999998807907,
+		"chiave": "stampa_750fece8f2ba",
+		"colore": "7a1a14",
+		"largo": 0.774999976158142,
+		"stile": "stampa",
+		"testo": "CITY OF CALDER\nEMERGENCY NOTICE"
+	},
+	{
+		"alto": 0.779999971389771,
+		"chiave": "stampa_59827963291b",
+		"colore": "f4efe2",
+		"largo": 2.23499989509583,
+		"stile": "stampa",
+		"testo": "MILITARY CHECKPOINT\nSTATION AVENUE CLOSED\nEVACUEES TO NORTH TRANSFER PENS"
+	},
+	{
+		"alto": 0.389999985694885,
+		"chiave": "stampa_9c948c307df5",
+		"colore": "151515",
+		"largo": 1.02999997138977,
+		"stile": "stampa",
+		"testo": "DANGER — SUBSIDENCE\nKEEP BACK"
+	},
+	{
+		"alto": 0.185000002384186,
+		"chiave": "stampa_f441107317cd",
+		"colore": "f2f6f0",
+		"largo": 1.02999997138977,
+		"stile": "stampa",
+		"testo": "DISPENSARY"
+	},
+	{
+		"alto": 0.469999998807907,
+		"chiave": "stampa_e0cb09c95a5e",
+		"colore": "e2dccb",
+		"largo": 1.375,
+		"stile": "stampa",
+		"testo": "CALDER SQUARE\n1931"
+	},
+	{
+		"alto": 0.595000028610229,
+		"chiave": "stampa_6207939381cb",
+		"colore": "1d2a3a",
+		"largo": 1.98000001907349,
+		"stile": "stampa",
+		"testo": "CALDER SQUARE\nREGISTRATION — ALL EVACUEES"
+	},
+	{
+		"alto": 0.330000013113022,
+		"chiave": "stampa_fac88b007c25",
+		"colore": "e4efe6",
+		"largo": 1.12000000476837,
+		"stile": "stampa",
+		"testo": "STAFF EXIT 2\nNORTH TRANSFER"
+	},
+	{
+		"alto": 0.699999988079071,
+		"chiave": "stampa_fcc7ac97fc6d",
+		"colore": "8f8b7f",
+		"largo": 7.73999977111816,
+		"stile": "stampa",
+		"testo": "NORTH TRANSFER  ·  FREIGHT & PASSENGER DEPOT"
+	},
+	{
+		"alto": 0.234999999403954,
+		"chiave": "stampa_384df850ad6a",
+		"colore": "9aa0a4",
+		"largo": 3.26999998092651,
+		"stile": "stampa",
+		"testo": "LINE 2 TRANSIT POLICE  ·  CALDER SQUARE POST"
+	},
+	{
+		"alto": 0.625,
+		"chiave": "stampa_7927d32534c8",
+		"colore": "77808a",
+		"largo": 6.01999998092651,
+		"stile": "stampa",
+		"testo": "CALDER SQUARE  ·  LINE 2"
+	},
+	{
+		"alto": 0.264999985694885,
+		"chiave": "stampa_efedef4162ed",
+		"colore": "b01c16",
+		"largo": 1.02999997138977,
+		"stile": "stampa",
+		"testo": "FIRST AID"
+	},
+	{
+		"alto": 0.330000013113022,
+		"chiave": "stampa_d275eba54eea",
+		"colore": "8c1d16",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "CLOSED\nALL OFFICERS ON\nEVACUATION DUTY"
+	},
+	{
+		"alto": 0.170000001788139,
+		"chiave": "stampa_4cdb872c6c05",
+		"colore": "eef1f4",
+		"largo": 0.860000014305115,
+		"stile": "stampa",
+		"testo": "DUTY DESK"
+	},
+	{
+		"alto": 0.389999985694885,
+		"chiave": "stampa_b52b209f0069",
+		"colore": "2a2a2a",
+		"largo": 1.88999998569489,
+		"stile": "stampa",
+		"testo": "LINE 2 SERVICE SUSPENDED\nTEMPORAL OPERATIONS ORDER 0430"
+	},
+	{
+		"alto": 0.125,
+		"chiave": "stampa_e77b257083f4",
+		"colore": "f4efe2",
+		"largo": 0.514999985694885,
+		"stile": "stampa",
+		"testo": "STAFF ONLY"
+	},
+	{
+		"alto": 0.155000001192093,
+		"chiave": "stampa_35d2a29dc6ba",
+		"colore": "eef1f4",
+		"largo": 1.63499999046326,
+		"stile": "stampa",
+		"testo": "ARMOURY  ·  DUTY SERGEANT  ·  FLOOD CONTROL  →"
+	},
+	{
+		"alto": 0.170000001788139,
+		"chiave": "stampa_a2ad78ae7a9a",
+		"colore": "eef1f4",
+		"largo": 1.54999995231628,
+		"stile": "stampa",
+		"testo": "ARMOURY — SIGN OUT ALL ROUNDS"
+	},
+	{
+		"alto": 0.109999999403954,
+		"chiave": "stampa_6a0c5d4c76f2",
+		"colore": "eef1f4",
+		"largo": 0.689999997615814,
+		"stile": "stampa",
+		"testo": "KEYS — LINE 2"
+	},
+	{
+		"alto": 0.360000014305115,
+		"chiave": "stampa_a15a6bc58039",
+		"colore": "151515",
+		"largo": 1.375,
+		"stile": "stampa",
+		"testo": "CALDER SQ. STATION\nFLOOD BARRIER"
+	},
+	{
+		"alto": 0.435000002384186,
+		"chiave": "stampa_4485f8cdd97f",
+		"colore": "202020",
+		"largo": 0.360000014305115,
+		"stile": "stampa",
+		"testo": "OPERATING\nINSTRUCTIONS"
+	},
+	{
+		"alto": 0.185000002384186,
+		"chiave": "stampa_ba36f3e88d47",
+		"colore": "f2f6f0",
+		"largo": 0.600000023841858,
+		"stile": "stampa",
+		"testo": "EMERGENCY EXIT\nPUSH BAR"
+	},
+	{
+		"alto": 0.125,
+		"chiave": "stampa_e93d4aa7fa79",
+		"colore": "f2f6f0",
+		"largo": 0.430000007152557,
+		"stile": "stampa",
+		"testo": "EXIT"
+	},
+	{
+		"alto": 0.389999985694885,
+		"chiave": "stampa_8b37318e49b6",
+		"colore": "f2f0e8",
+		"largo": 2.23499989509583,
+		"stile": "stampa",
+		"testo": "LINE 2  ·  SOUTHBOUND\nSERVICE TUNNEL — AUTHORISED STAFF"
+	},
+	{
+		"alto": 0.344999998807907,
+		"chiave": "stampa_d9a660e360dd",
+		"colore": "f4efe2",
+		"largo": 1.88999998569489,
+		"stile": "stampa",
+		"testo": "LINE 2 CLOSED\nBY ORDER OF TEMPORAL OPERATIONS"
+	},
+	{
+		"alto": 0.584999978542328,
+		"chiave": "stampa_270fca40abb7",
+		"colore": "26303e",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "EVACUATION ORDER\n\nALL RESIDENTS\nREPORT TO THE\nNORTH TRANSFER PENS\n\nONE BAG PER PERSON"
+	},
+	{
+		"alto": 0.550000011920929,
+		"chiave": "stampa_1859ccc2d547",
+		"colore": "4f5155",
+		"largo": 0.444999992847443,
+		"stile": "stampa",
+		"testo": "EVACUATION ORDER\n\nALL RESIDENTS\nREPORT TO THE\nNORTH TRANSFER PENS\n\nONE BAG PER PERSON"
+	},
+	{
+		"alto": 0.584999978542328,
+		"chiave": "stampa_72d2180e47d5",
+		"colore": "26303e",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "CITY OF CALDER\n\nCURFEW 20:00\n\nBY ORDER OF THE\nEMERGENCY OFFICE"
+	},
+	{
+		"alto": 0.550000011920929,
+		"chiave": "stampa_d15d6ec539b4",
+		"colore": "4f5155",
+		"largo": 0.444999992847443,
+		"stile": "stampa",
+		"testo": "CITY OF CALDER\n\nCURFEW 20:00\n\nBY ORDER OF THE\nEMERGENCY OFFICE"
+	},
+	{
+		"alto": 0.584999978542328,
+		"chiave": "stampa_e4b4b1fc525b",
+		"colore": "26303e",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "BOIL ALL WATER\n\nDO NOT DRINK\nFROM THE TAPS\nUNTIL FURTHER NOTICE"
+	},
+	{
+		"alto": 0.584999978542328,
+		"chiave": "stampa_17e4c5704666",
+		"colore": "26303e",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "MISSING\n\nNORA HALE, 9\nRED COAT\nLAST SEEN\nCALDER SQUARE 05:20"
+	},
+	{
+		"alto": 0.550000011920929,
+		"chiave": "stampa_7adbafc61627",
+		"colore": "4f5155",
+		"largo": 0.444999992847443,
+		"stile": "stampa",
+		"testo": "MISSING\n\nNORA HALE, 9\nRED COAT\nLAST SEEN\nCALDER SQUARE 05:20"
+	},
+	{
+		"alto": 0.584999978542328,
+		"chiave": "stampa_b281d4b9e331",
+		"colore": "26303e",
+		"largo": 0.474999994039536,
+		"stile": "stampa",
+		"testo": "LINE 2 CLOSED\n\nTEMPORAL OPERATIONS\nSERVICE ONLY"
+	},
+	{
+		"alto": 0.550000011920929,
+		"chiave": "stampa_327734c00280",
+		"colore": "4f5155",
+		"largo": 0.444999992847443,
+		"stile": "stampa",
+		"testo": "LINE 2 CLOSED\n\nTEMPORAL OPERATIONS\nSERVICE ONLY"
+	},
+	{
+		"alto": 0.550000011920929,
+		"chiave": "stampa_972430a54cd4",
+		"colore": "4f5155",
+		"largo": 0.444999992847443,
+		"stile": "stampa",
+		"testo": "BOIL ALL WATER\n\nDO NOT DRINK\nFROM THE TAPS\nUNTIL FURTHER NOTICE"
+	},
+	{
+		"alto": 0.790000021457672,
+		"chiave": "vernice_87152e8c80b6",
+		"colore": "d6d0bd",
+		"largo": 1.52499997615814,
+		"stile": "vernice",
+		"testo": "05  ←"
+	},
+	{
+		"alto": 0.455000013113022,
+		"chiave": "vernice_872d6512cf7e",
+		"colore": "c8c2b0",
+		"largo": 1.58500003814697,
+		"stile": "vernice",
+		"testo": "POLICE  ←"
+	},
+	{
+		"alto": 0.709999978542328,
+		"chiave": "vernice_ccd9345a5917",
+		"colore": "c8c2b0",
+		"largo": 1.50499999523163,
+		"stile": "vernice",
+		"testo": "05:\nKEYS INSIDE"
+	},
+	{
+		"alto": 0.759999990463257,
+		"chiave": "vernice_9a40667225c9",
+		"colore": "cf3420",
+		"largo": 2.13000011444092,
+		"stile": "vernice",
+		"testo": "DON'T STOP\nAT THE FOUNTAIN"
+	},
+	{
+		"alto": 0.610000014305115,
+		"chiave": "vernice_7cb08d7995d4",
+		"colore": "cf3420",
+		"largo": 1.62000000476837,
+		"stile": "vernice",
+		"testo": "THEY SLEEP\nIN THE CHOPPER"
+	},
+	{
+		"alto": 0.379999995231628,
+		"chiave": "vernice_a568ee619652",
+		"colore": "d8d2c2",
+		"largo": 1.97000002861023,
+		"stile": "vernice",
+		"testo": "NO WATER HERE"
+	},
+	{
+		"alto": 0.430000007152557,
+		"chiave": "vernice_fcefbde7c072",
+		"colore": "a8241a",
+		"largo": 1.88999998569489,
+		"stile": "vernice",
+		"testo": "DEAD INSIDE"
+	},
+	{
+		"alto": 0.165000006556511,
+		"chiave": "vernice_4b036459c799",
+		"colore": "d8d2c2",
+		"largo": 0.670000016689301,
+		"stile": "vernice",
+		"testo": "IIII IIII III"
+	},
+	{
+		"alto": 0.234999999403954,
+		"chiave": "stampa_97d69a294cf4",
+		"colore": "2f6f8a",
+		"largo": 0.300000011920929,
+		"stile": "stampa",
+		"testo": "22C"
+	},
+	{
+		"alto": 0.234999999403954,
+		"chiave": "stampa_d2d4670fc738",
+		"colore": "2f6f8a",
+		"largo": 0.280000001192093,
+		"stile": "stampa",
+		"testo": "22F"
+	},
+	{
+		"alto": 0.234999999403954,
+		"chiave": "stampa_b094adac80cf",
+		"colore": "2f6f8a",
+		"largo": 0.314999997615814,
+		"stile": "stampa",
+		"testo": "22G"
+	},
+	{
+		"alto": 0.234999999403954,
+		"chiave": "stampa_83b28961aa46",
+		"colore": "2f6f8a",
+		"largo": 0.319999992847443,
+		"stile": "stampa",
+		"testo": "22H"
+	},
+	{
+		"alto": 0.985000014305115,
+		"chiave": "stampa_d34f12ec742e",
+		"colore": "9ba7aa",
+		"largo": 0.824999988079071,
+		"stile": "stampa",
+		"testo": "22"
+	},
+	{
+		"alto": 1.28999996185303,
+		"chiave": "stampa_12cb1123f448",
+		"colore": "2f6f8a",
+		"largo": 2.25,
+		"stile": "stampa",
+		"testo": "S-CORP"
+	},
+	{
+		"alto": 0.25,
+		"chiave": "stampa_cca996463921",
+		"colore": "8a9599",
+		"largo": 1.75,
+		"stile": "stampa",
+		"testo": "APPLIED TEMPORAL RESEARCH  ·  LEVEL 22"
+	},
+	{
+		"alto": 0.215000003576279,
+		"chiave": "stampa_3876a03f582e",
+		"colore": "c7d0d2",
+		"largo": 1.75,
+		"stile": "stampa",
+		"testo": "<<  LAB A-07  /  CONTAINMENT"
+	},
+	{
+		"alto": 0.215000003576279,
+		"chiave": "stampa_4c3d143c3d17",
+		"colore": "c7d0d2",
+		"largo": 1.09500002861023,
+		"stile": "stampa",
+		"testo": "RECEPTION  >>"
+	},
+	{
+		"alto": 0.215000003576279,
+		"chiave": "stampa_7630dc7b5048",
+		"colore": "c7d0d2",
+		"largo": 1.75,
+		"stile": "stampa",
+		"testo": "A-07  ·  AUTHORISED STAFF ONLY"
+	},
+	{
+		"alto": 0.660000026226044,
+		"chiave": "stencil_8e7f76da3463",
+		"colore": "c9cfd1",
+		"largo": 1.01999998092651,
+		"stile": "stencil",
+		"testo": "A-07"
+	},
+	{
+		"alto": 0.670000016689301,
+		"chiave": "vernice_a9bc2c0d1474",
+		"colore": "7a1d14",
+		"largo": 1.63999998569489,
+		"stile": "vernice",
+		"testo": "22E\nSEALED BY ORDER OF\nS-CORP SECURITY"
+	},
+	{
+		"alto": 0.560000002384186,
+		"chiave": "vernice_b0abe2b9a493",
+		"colore": "5b1510",
+		"largo": 1.96000003814697,
+		"stile": "vernice",
+		"testo": "SUBJECT 4"
+	},
+	{
+		"alto": 0.254999995231628,
+		"chiave": "stampa_e7806352ae41",
+		"colore": "9fb6c0",
+		"largo": 2.0,
+		"stile": "stampa",
+		"testo": "PENDULUM  ·  E-07 CALIBRATION"
+	},
+	{
+		"alto": 1.50499999523163,
+		"chiave": "stencil_2f306239926f",
+		"colore": "c9a227",
+		"largo": 2.33999991416931,
+		"stile": "stencil",
+		"testo": "A-07"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_5b411a46e76f",
+		"colore": "151515",
+		"largo": 0.899999976158142,
+		"stile": "stampa",
+		"testo": "TEMPORAL CONTAINMENT\nAUTHORIZED PERSONNEL ONLY"
+	},
+	{
+		"alto": 0.280000001192093,
+		"chiave": "stampa_8b7b44012a8a",
+		"colore": "8a1a12",
+		"largo": 0.899999976158142,
+		"stile": "stampa",
+		"testo": "DO NOT ENTER THE RING\nWHILE THE PENDULUM IS ACTIVE"
+	},
+	{
+		"alto": 1.35500001907349,
+		"chiave": "stampa_030782be176d",
+		"colore": "2f6f8a",
+		"largo": 3.50999999046326,
+		"stile": "stampa",
+		"testo": "S-CORP"
+	},
+	{
+		"alto": 0.519999980926514,
+		"chiave": "gesso_db728a0b9b4b",
+		"colore": "e8e6dc",
+		"largo": 0.819999992847443,
+		"stile": "gesso",
+		"testo": "PENDULUM - FULL TEST\n03 / 17  - DONE\nA-07 = test date\n(don't write it here, Paul)"
+	},
+	{
+		"alto": 1.20500004291534,
+		"chiave": "stencil_46ad4a93ca23",
+		"colore": "c7bfa8",
+		"largo": 1.00999999046326,
+		"stile": "stencil",
+		"testo": "30"
+	},
+	{
+		"alto": 0.310000002384186,
+		"chiave": "stencil_f0c49f66d68c",
+		"colore": "a39a83",
+		"largo": 1.25499999523163,
+		"stile": "stencil",
+		"testo": "▲ 31   ▼ 29"
+	},
+	{
+		"alto": 1.20500004291534,
+		"chiave": "stencil_a03b74738123",
+		"colore": "c7bfa8",
+		"largo": 1.00999999046326,
+		"stile": "stencil",
+		"testo": "31"
+	},
+	{
+		"alto": 0.310000002384186,
+		"chiave": "stencil_26239680cc43",
+		"colore": "a39a83",
+		"largo": 1.61000001430511,
+		"stile": "stencil",
+		"testo": "▼ 29   ▲ ROOF"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_3b6caf6eae14",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "22"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_e92d949e4999",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "23"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_d7326b571f68",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "24"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_2bdc5d1dc22e",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "25"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_6c6b78792e1f",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "26"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_831cf370bcdf",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "27"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_f677632d5d56",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "28"
+	},
+	{
+		"alto": 0.875,
+		"chiave": "stampa_a58836ff8345",
+		"colore": "8d877a",
+		"largo": 0.730000019073486,
+		"stile": "stampa",
+		"testo": "29"
+	},
+	{
+		"alto": 0.0799999982118607,
+		"chiave": "stampa_f76f8bcd1f08",
+		"colore": "1d1d1b",
+		"largo": 0.449999988079071,
+		"stile": "stampa",
+		"testo": "SERVICE LIFT · 8 PERSONS · 630 KG"
+	},
+	{
+		"alto": 0.5,
+		"chiave": "gesso_940dcef160d3",
+		"colore": "e8e6dc",
+		"largo": 0.699999988079071,
+		"stile": "gesso",
+		"testo": "PENDULUM - FULL TEST\n03 / 17  - DONE\nA-07 = test date\n(don't write it here, Paul)"
+	},
+	{
+		"alto": 0.109999999403954,
+		"chiave": "stampa_932a6dc1768e",
+		"colore": "ffb347",
+		"largo": 0.615000009536743,
+		"stile": "stampa",
+		"testo": "SERVICE ANNEX"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_38b2d32b6990",
+		"colore": "3a3226",
+		"largo": 0.25,
+		"stile": "stampa",
+		"testo": "S4 · 0.15"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_e4097c47beca",
+		"colore": "3a3226",
+		"largo": 0.25,
+		"stile": "stampa",
+		"testo": "S4 · 0.30"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_8e2f633243d4",
+		"colore": "3a3226",
+		"largo": 0.25,
+		"stile": "stampa",
+		"testo": "S4 · 0.45"
+	},
+	{
+		"alto": 0.0900000035762787,
+		"chiave": "stampa_3cb684116ea6",
+		"colore": "3a3226",
+		"largo": 0.25,
+		"stile": "stampa",
+		"testo": "S4 · 0.60"
+	},
+	{
+		"alto": 0.170000001788139,
+		"chiave": "stampa_e7cdce5057b7",
+		"colore": "ffb347",
+		"largo": 1.0349999666214,
+		"stile": "stampa",
+		"testo": "LINE S   SERVICE ANNEX   06:00   P2\nALL OTHER SERVICES SUSPENDED"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_d706a50e2688",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "1"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_2b4e96919400",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "2"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_6d8460448a8d",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "3"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_48e37c2df0ce",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "4"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_d033a82f12d7",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "5"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_c62c4941f212",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "6"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_48a0d10a9fda",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "7"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_f64497ff3c30",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "8"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_d41b181d1c2c",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "C"
+	},
+	{
+		"alto": 0.0350000001490116,
+		"chiave": "stampa_cd768544e847",
+		"colore": "efe6cf",
+		"largo": 0.0149999996647239,
+		"stile": "stampa",
+		"testo": "R"
+	},
+	{
+		"alto": 0.270000010728836,
+		"chiave": "stampa_bf39dcfbd0ee",
+		"colore": "e9dcb8",
+		"largo": 0.740000009536743,
+		"stile": "stampa",
+		"testo": "STORE · GALLERY 4\nRELAY MAIN FUSES · CABIN 4\nWITHDRAWN BY T.O. ORDER 7-S\nSEALED"
+	},
+	{
+		"alto": 0.0700000002980232,
+		"chiave": "stampa_a4f2e17607a2",
+		"colore": "a9a99a",
+		"largo": 0.239999994635582,
+		"stile": "stampa",
+		"testo": "REFUGE 1"
+	},
+	{
+		"alto": 0.0700000002980232,
+		"chiave": "stampa_c5d48820b57e",
+		"colore": "a9a99a",
+		"largo": 0.239999994635582,
+		"stile": "stampa",
+		"testo": "REFUGE 2"
+	},
+	{
+		"alto": 0.0700000002980232,
+		"chiave": "stampa_af1a8c97e5de",
+		"colore": "a9a99a",
+		"largo": 0.239999994635582,
+		"stile": "stampa",
+		"testo": "REFUGE 3"
+	},
+	{
+		"alto": 0.219999998807907,
+		"chiave": "stampa_8dbc9c57ec18",
+		"colore": "ffb347",
+		"largo": 1.11500000953674,
+		"stile": "stampa",
+		"testo": "ARRIVALS\nNT-065   NORTH TRANSFER   05:47   ARRIVED\nLINE S   T.O. SPECIAL        06:10   P1"
+	}
+]

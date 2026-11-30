@@ -1,0 +1,169 @@
+{
+  "SM_OC_Puzzle_Sector7Terrace": {
+    "alignment": "puzzle_sockets",
+    "placement_xz_m": [
+      -4.2,
+      4.2,
+      -12.2,
+      6.67
+    ],
+    "terrace_height_m": 5,
+    "gangway_before_m": 6,
+    "gangway_after": false
+  },
+  "SM_OC_Puzzle_RaisedPlanter2m": {
+    "alignment": "exact",
+    "placement_xz_m": [
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "size_xz_m": [
+      2,
+      2
+    ],
+    "soil_height_m": 0.524
+  },
+  "SM_OC_Puzzle_Ficus": {
+    "alignment": "growth_socket",
+    "placement_xz_m": [
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "planting_origin_gltf_m": [
+      0,
+      0,
+      0
+    ],
+    "sprout_height_m": 0.4,
+    "ramp_start_gltf_m": [
+      0,
+      0,
+      -0.7
+    ],
+    "ramp_end_gltf_m": [
+      0,
+      5,
+      -10.2
+    ],
+    "ramp_slope_degrees": 27.76,
+    "walkable_width_m": 1.52,
+    "collision": "collision/SM_OC_Puzzle_Ficus_Dopo_Collision.glb"
+  },
+  "SM_OC_Lab_Pendulum": {
+    "alignment": "mechanical_pivots",
+    "placement_xz_m": [
+      -2.2,
+      2.2,
+      -1.08,
+      2.141
+    ],
+    "base_diameter_m": 2,
+    "outer_ring_diameter_m": 1.5,
+    "inner_ring_diameter_m": 1.1,
+    "ring_core_pivot_gltf_m": [
+      0,
+      2.025,
+      0
+    ],
+    "parts": [
+      "OuterRing",
+      "InnerRing",
+      "Core",
+      "Racks",
+      "Console",
+      "Cables"
+    ]
+  },
+  "SM_OC_Wall_WallCableTrayStraight": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -1.2,
+      1.2,
+      0,
+      0.27
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_WallCableTrayElbow": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.52,
+      0.52,
+      0,
+      0.27
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_DistributionPanel": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.445,
+      0.94,
+      0,
+      0.33
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_LouverVentGrille": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.648,
+      0.648,
+      0,
+      0.18
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_WallPipeManifold": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -1.14,
+      1.01,
+      0,
+      0.42
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_CagedCeilingNeon": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.79,
+      0.79,
+      0,
+      0.19
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_CeramicWallCladding": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.905,
+      0.905,
+      0,
+      0.13
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  },
+  "SM_OC_Wall_ConcreteSpallPanel": {
+    "alignment": "wall_socket",
+    "placement_xz_m": [
+      -0.605,
+      0.605,
+      0,
+      0.18
+    ],
+    "wall_mount_plane_gltf_z": 0,
+    "front_axis": "+Z"
+  }
+}

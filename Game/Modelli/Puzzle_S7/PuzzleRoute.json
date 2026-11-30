@@ -1,0 +1,66 @@
+{
+  "units": "meters",
+  "up_axis": "Y",
+  "planting_origin": [
+    0,
+    0,
+    0
+  ],
+  "route_assets": {
+    "Both": {
+      "Sector7Terrace": [
+        0,
+        0,
+        -10.2
+      ],
+      "RaisedPlanter2m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Before": {
+      "Ficus": [
+        0,
+        0.525,
+        0
+      ],
+      "TerraceCollision": [
+        0,
+        0,
+        -10.2
+      ]
+    },
+    "After": {
+      "Ficus": [
+        0,
+        0,
+        0
+      ],
+      "TerraceCollision": [
+        0,
+        0,
+        -10.2
+      ],
+      "FicusCollision": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "root_ramp": {
+    "start": [
+      0,
+      0,
+      -0.7
+    ],
+    "end": [
+      0,
+      5,
+      -10.2
+    ],
+    "width": 1.52,
+    "slope_degrees": 27.76
+  }
+}

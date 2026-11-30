@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Game/Intro/clip_apertura.gd" id="1"]
+[ext_resource type="PackedScene" path="res://Game/Intro/Camera31C_Prima.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://Game/Civili/Compagna.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://Game/Civili/Figlia.tscn" id="4"]
+
+[node name="ClipApertura" type="Node3D"]
+script = ExtResource("1")
+scena_successiva = "res://Game/Fase1/Fase1.tscn"
+passa_dal_caricamento = true
+
+[node name="Set" parent="." instance=ExtResource("2")]
+
+[node name="Compagna" parent="." instance=ExtResource("3")]
+
+[node name="Figlia" parent="." instance=ExtResource("4")]

@@ -1,0 +1,70 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Game/Intro/camera_31c.gd" id="1"]
+
+[node name="Camera31C_Prima" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Stanza" type="Node3D" parent="."]
+
+[node name="Arredi" type="Node3D" parent="."]
+
+[node name="Interni" type="Node3D" parent="."]
+
+[node name="VistaSud" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="Alba" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.24, 2.76, 0)
+light_color = Color(1, 0.818, 0.66, 1)
+light_energy = 1.55
+shadow_enabled = true
+directional_shadow_max_distance = 10.0
+
+[node name="RimbalzoFinestra" type="OmniLight3D" parent="."]
+position = Vector3(1.73, 1.63, -9.32)
+light_color = Color(0.79, 0.85, 1, 1)
+light_energy = 0.40
+omni_range = 5.1
+
+[node name="Camere" type="Node3D" parent="."]
+
+[node name="DallaPorta" type="Camera3D" parent="Camere"]
+position = Vector3(0.03, 1.59, -5.93)
+rotation = Vector3(-0.155, -0.62, 0)
+current = true
+fov = 68.0
+far = 650.0
+
+[node name="DalRisveglio" type="Camera3D" parent="Camere"]
+position = Vector3(0.6, 0.31, -8.9)
+rotation = Vector3(0.096, -2.477, -0.20)
+fov = 70.0
+far = 650.0
+
+[node name="DallaFinestra" type="Camera3D" parent="Camere"]
+position = Vector3(1.67, 1.51, -8.18)
+rotation = Vector3(-0.10, 0.09, 0)
+fov = 57.0
+far = 650.0
+
+[node name="Cucina" type="Camera3D" parent="Camere"]
+position = Vector3(-0.08, 1.62, -1.51)
+rotation = Vector3(-0.16, 0.94, 0)
+fov = 67.0
+
+[node name="Soggiorno" type="Camera3D" parent="Camere"]
+position = Vector3(0.62, 1.70, -1.48)
+rotation = Vector3(-0.18, -0.74, 0)
+fov = 70.0
+
+[node name="Bagno" type="Camera3D" parent="Camere"]
+position = Vector3(-2.65, 1.58, -5.85)
+rotation = Vector3(-0.23, -0.06, 0)
+fov = 75.0
+
+[node name="BagnoVersoPorta" type="Camera3D" parent="Camere"]
+position = Vector3(-2.18, 1.53, -9.48)
+rotation = Vector3(-0.25, 2.95, 0)
+fov = 75.0

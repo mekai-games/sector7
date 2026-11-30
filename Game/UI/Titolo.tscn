@@ -1,0 +1,175 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://Game/UI/titolo.gd" id="1"]
+[ext_resource type="Theme" path="res://Game/UI/tema.tres" id="2"]
+[ext_resource type="Texture2D" path="res://Game/UI/immagini/titolo_prima.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://Game/UI/immagini/titolo_dopo.jpg" id="4"]
+[ext_resource type="Shader" path="res://Game/UI/shader/sfondo_titolo.gdshader" id="5"]
+[ext_resource type="Texture2D" path="res://Game/UI/logo/marchio.svg" id="6"]
+[ext_resource type="PackedScene" path="res://Game/UI/PannelloImpostazioni.tscn" id="7"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sfondo"]
+shader = ExtResource("5")
+shader_parameter/dopo = ExtResource("4")
+shader_parameter/angolo = 0.0
+shader_parameter/morbidezza = 0.24
+shader_parameter/perno = Vector2(0.5, -0.7)
+shader_parameter/aspetto = 1.7778
+shader_parameter/zoom = 1.035
+shader_parameter/spostamento = Vector2(0, 0)
+shader_parameter/ombra_sinistra = 0.6
+shader_parameter/vignetta = 0.35
+
+[node name="Titolo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+
+[node name="Sfondo" type="TextureRect" parent="."]
+unique_name_in_owner = true
+texture_filter = 4
+material = SubResource("ShaderMaterial_sfondo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Colonna" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 96
+theme_override_constants/margin_top = 92
+theme_override_constants/margin_right = 96
+theme_override_constants/margin_bottom = 60
+
+[node name="Pila" type="VBoxContainer" parent="Colonna"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="Marchio" type="TextureRect" parent="Colonna/Pila"]
+unique_name_in_owner = true
+texture_filter = 4
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 2
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spazio" type="Control" parent="Colonna/Pila"]
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Titolo" type="Label" parent="Colonna/Pila"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Titolo"
+text = "SECTOR 7"
+
+[node name="Epoca" type="Label" parent="Colonna/Pila"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Sezione"
+theme_override_font_sizes/font_size = 16
+text = "BEFORE  ·  05:58, the day of the test"
+
+[node name="Spinta" type="Control" parent="Colonna/Pila"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="Menu" type="VBoxContainer" parent="Colonna/Pila"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="NuovaPartita" type="Button" parent="Colonna/Pila/Menu"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"PulsanteMenu"
+text = "New game"
+alignment = 0
+
+[node name="Impostazioni" type="Button" parent="Colonna/Pila/Menu"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"PulsanteMenu"
+text = "Settings"
+alignment = 0
+
+[node name="Esci" type="Button" parent="Colonna/Pila/Menu"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+theme_type_variation = &"PulsanteMenu"
+text = "Quit"
+alignment = 0
+
+[node name="Spazio2" type="Control" parent="Colonna/Pila"]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Suggerimento" type="Label" parent="Colonna/Pila"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"Didascalia"
+text = "↑ ↓   select        Enter   confirm"
+
+[node name="Studio" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -340.0
+offset_top = -84.0
+offset_right = -96.0
+offset_bottom = -60.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_type_variation = &"Sezione"
+theme_override_font_sizes/font_size = 13
+text = "MEKAI GAMES"
+horizontal_alignment = 2
+
+[node name="PannelloImpostazioni" parent="." instance=ExtResource("7")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Nero" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
