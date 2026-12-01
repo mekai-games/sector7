@@ -3,10 +3,10 @@
 # Sector 7
 
 *March 17, 05:31. Lucius kisses his wife and daughter goodbye and leaves for a test at Sector 7.*
-*The Pendulum was supposed to hold time still. It tore it in two.*
+*The test went wrong, and it ruined everything.*
 
-A first-person survival horror game about one place that exists twice: **BEFORE**, the morning of the test,
-and **AFTER**, the overgrown ruin it became. The E-07 on your wrist **shifts** you between them. What is
+A first-person survival horror game. The E-07 on Lucius's wrist can still reach back to **BEFORE**, the
+morning of the test, from **AFTER**, the overgrown ruin the world became. **Shift** between the two: what is
 collapsed in one era stands in the other; what is sealed in one has rotted open in the other.
 
 Made by **Mekai Games** for **GitHub Game Off 2026** (theme: **SHIFT**).
