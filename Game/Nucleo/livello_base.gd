@@ -205,6 +205,11 @@ func _ready() -> void:
 	salva_checkpoint("inizio")
 	if OS.has_feature("web"):
 		_scalda_web.call_deferred()
+		# Nel browser solo le luci vicine restano nel disegno: se no la torcia non illumina (luci_web.gd).
+		var luci: Node = preload("res://Game/Nucleo/resa/luci_web.gd").new()
+		luci.name = "LuciWeb"
+		luci.livello = self
+		add_child(luci)
 	# "Continue" dal titolo: il checkpoint salvato su disco per questa scena.
 	if da_disco:
 		_carica_da_disco.call_deferred(da.checkpoint)
