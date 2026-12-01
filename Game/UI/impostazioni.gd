@@ -108,6 +108,10 @@ static func carica() -> void:
 		return
 	_caricate = true
 	_valori = PREDEFINITE.duplicate()
+	# Nel browser (Compatibility, un solo thread) si parte leggeri: ombre solo del sole e 3D più piccolo.
+	if OS.has_feature("web"):
+		_valori["qualita_ombre"] = 1.0
+		_valori["scala_3d"] = 0.75
 	var cfg := ConfigFile.new()
 	if cfg.load(FILE) == OK:
 		for chiave: String in PREDEFINITE:

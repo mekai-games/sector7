@@ -28,8 +28,10 @@ static func applica(livello: Node) -> void:
 	var forward := RenderingServer.get_current_rendering_method() == "forward_plus"
 	var vp := livello.get_viewport()
 	var ombre := clampi(roundi(float(IMPOSTAZIONI.valore("qualita_ombre"))), 0, 3)
-	if vp.positional_shadow_atlas_size != ATLANTE[ombre]:
-		vp.positional_shadow_atlas_size = ATLANTE[ombre]
+	# Nel browser le ombre delle lampade (sei passate per ognuna in Compatibility) costano troppo: solo il sole.
+	var atlante: int = 0 if OS.has_feature("web") else ATLANTE[ombre]
+	if vp.positional_shadow_atlas_size != atlante:
+		vp.positional_shadow_atlas_size = atlante
 	# La morbidezza delle ombre ricompila gli shader: solo se cambia (un livello che prende il posto di un altro
 	# mentre si cammina la riapplicava uguale, con un fermo e gli avvisi del motore).
 	if _morbidezza != MORBIDEZZA[ombre]:

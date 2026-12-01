@@ -22,6 +22,8 @@ const VICINE := 125.0
 const GIUNTA := .9
 
 var lampo: DirectionalLight3D
+## Nel browser il lampo non si spegne mai del tutto (vedi `_bagliore`).
+const MINIMO_WEB := 0.001
 var ambiente: Environment
 var _attesa_lampo := 9.0
 var _energia_cielo := 0.0
@@ -43,7 +45,7 @@ func costruisci(liv: Node3D) -> void:
 	_gocce_vicine()
 	lampo = DirectionalLight3D.new()
 	lampo.light_color = Color("#dfe8ff")
-	lampo.light_energy = 0.0
+	lampo.light_energy = MINIMO_WEB if OS.has_feature("web") else 0.0
 	lampo.rotation_degrees = Vector3(-35, 40, 0)
 	lampo.shadow_enabled = false
 	lampo.light_volumetric_fog_energy = 3.0
@@ -80,9 +82,14 @@ func fulmine(forza := 1.0) -> void:
 
 
 func _bagliore(forza: float) -> void:
-	lampo.light_energy = 2.6 * forza
-	# Le ombre del lampo (i montanti delle finestre sui muri) solo per l'istante del bagliore.
-	lampo.shadow_enabled = forza > 0.0
+	# Nel browser il lampo resta sempre acceso (appena appena) e senza ombre: accenderlo o dargli le ombre
+	# solo al bagliore ricompila tutti i materiali della torre, e la pagina si fermava per venti secondi.
+	if OS.has_feature("web"):
+		lampo.light_energy = maxf(2.6 * forza, MINIMO_WEB)
+	else:
+		lampo.light_energy = 2.6 * forza
+		# Le ombre del lampo (i montanti delle finestre sui muri) solo per l'istante del bagliore.
+		lampo.shadow_enabled = forza > 0.0
 	if ambiente:
 		(ambiente.sky.sky_material as PanoramaSkyMaterial).energy_multiplier = _energia_cielo * (1.0 + 5.0 * forza)
 

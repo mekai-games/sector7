@@ -45,6 +45,8 @@ func _process(dt: float) -> void:
 	# Due fotogrammi a schermo prima di chiedere la scena: la scritta si vede subito.
 	if not _richiesta and _t > .1:
 		_richiesta = true
+		if destinazione == "res://Game/Fase1/Fase1.tscn":
+			preload("res://Game/Nucleo/resa/avviso_web.gd").mostra()
 		ResourceLoader.load_threaded_request(destinazione)
 		return
 	if not _richiesta:

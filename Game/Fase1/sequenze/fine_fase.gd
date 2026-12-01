@@ -12,6 +12,7 @@ extends "res://Game/Fase1/sequenze/sequenza.gd"
 const UI := preload("res://Game/UI/interfaccia.gd")
 const ZONA := preload("res://Game/Nucleo/zona.gd")
 const CAMION := preload("res://Game/Nucleo/camion.gd")
+const FINE_DEMO := preload("res://Game/UI/fine_demo_web.gd")
 const COMUNE := -1
 ## Viaggio minimo prima di arrivare (anche se il deposito è già pronto).
 const VIAGGIO := 16.0
@@ -183,6 +184,10 @@ func _sali() -> void:
 ## fermo dell'immagine cade nel buio, con il motore che continua. Finito, al buio, il cambio.
 func _viaggio(cam: Node3D) -> void:
 	var deposito: Node = null
+	# Nel browser la demo finisce qui: niente deposito, la schermata che invita a scaricare il gioco.
+	var demo_web := OS.has_feature("web") and prosegui
+	if demo_web:
+		prosegui = false
 	if prosegui:
 		ResourceLoader.load_threaded_request(UI.SCENA_FASE2)
 	var t := 0.0
@@ -216,7 +221,9 @@ func _viaggio(cam: Node3D) -> void:
 			break
 	chiusa = true
 	conclusa.emit()
-	if prosegui:
+	if demo_web:
+		FINE_DEMO.mostra(get_tree())
+	elif prosegui:
 		_alla_fase2(cam, deposito)
 
 

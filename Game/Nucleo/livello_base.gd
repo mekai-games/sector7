@@ -203,9 +203,28 @@ func _ready() -> void:
 	# a metà salto, titolo e partita dopo andavano al 22% della velocità.
 	tree_exiting.connect(func() -> void: Engine.time_scale = 1.0)
 	salva_checkpoint("inizio")
+	if OS.has_feature("web"):
+		_scalda_web.call_deferred()
 	# "Continue" dal titolo: il checkpoint salvato su disco per questa scena.
 	if da_disco:
 		_carica_da_disco.call_deferred(da.checkpoint)
+
+
+## Nel browser: i primi fotogrammi compilano gli shader (la pagina si ferma). Intanto, sotto il nero d'ingresso,
+## si accende la torcia per tre fotogrammi, così la sua variante si compila adesso e non al primo uso; poi
+## sparisce l'avviso HTML del caricamento (avviso_web.gd).
+func _scalda_web() -> void:
+	var torcia: Light3D = giocatore.torcia if giocatore else null
+	var accesa := torcia.visible if torcia else false
+	if torcia:
+		torcia.visible = true
+	for i in 3:
+		await RenderingServer.frame_post_draw
+	if is_instance_valid(torcia):
+		torcia.visible = accesa
+	for i in 4:
+		await RenderingServer.frame_post_draw
+	preload("res://Game/Nucleo/resa/avviso_web.gd").nascondi()
 
 
 ## Riparte dal checkpoint letto da disco, a livello costruito (dopo il _ready delle sottoclassi).
